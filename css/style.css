@@ -180,6 +180,40 @@ main p {
     font-size: 0.95rem;
 }
 
+/* Skills Container */
+.skills-container {
+    display: grid;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.skill-category {
+    background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(139, 92, 246, 0.05));
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.skill-category:hover {
+    border-color: var(--accent-cyan);
+    box-shadow: 0 4px 16px rgba(6, 182, 212, 0.1);
+    transform: translateY(-2px);
+}
+
+.skill-category h4 {
+    color: var(--accent-cyan);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.skill-category p {
+    color: var(--text-gray);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
 /* Formulário de Contato */
 .form-group {
     margin-bottom: 20px;
